@@ -159,3 +159,21 @@ Feature list:
     - [bottle](http://bottlepy.org/docs/dev/index.html): 目前最简单好用的web框架, 后续做的功能，就靠它对外发布。
     - 豆瓣 和 TED的API，逐步了解
     - 微信公众号： 和自己的web服务关联起来，以后自己想折腾点啥，随便整。
+
+## 日报
+
+20150429 free  
+- 学习SAE教程
+http://chaos2.qiniudn.com/sae/build/html/index.html
+https://sae-python.readthedocs.org/en/latest/tools.html#saecloud
+  
+- 了解两个github上的两个微信后台python库
+https://github.com/whtsky/WeRoBot
+https://github.com/doraemonext/wechat-python-sdk
+
+- 疑惑：还未搞清楚如何github部署？
+- 待完成：微信后台的SAE环境和本地环境
+
+
+
+
