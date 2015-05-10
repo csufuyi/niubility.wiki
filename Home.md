@@ -171,8 +171,33 @@ https://sae-python.readthedocs.org/en/latest/tools.html#saecloud
 https://github.com/whtsky/WeRoBot
 https://github.com/doraemonext/wechat-python-sdk
 
-- 疑惑：还未搞清楚如何github部署？
-- 待完成：微信后台的SAE环境和本地环境
+## 进度
+已完成：
+微信公众号后台搭建
+豆瓣API的申请和鉴权测试
+
+待完成：
+实际API的使用
+返回数据的组织
+
+存在的问题：
+在web后台中第三方的token管理和刷新有什么好的建议？
+目前计划用DB存储用户的相关数据，并在访问失效以后做刷新。
+
+
+QA总结：
+再考察一遍werobot；如何对微信的token进行管理；
+考虑用kvdb管理token
+主程完成工作，其他人分工合作；
+
+QA演示总结问题：
+完成的功能要讲解清楚：（这次默认大家看了邮件，没有提前讲解产品）
+演示过程功能做成PPT或者示意图分享到群内：（这次用微信，资料发送的邮件）
+产品功能要保证可用性：（调试授权代码合入后有问题）
+遇到的问题提前列出清单：（方便老师查看，节约时间）
+
+
+
 
 
 
