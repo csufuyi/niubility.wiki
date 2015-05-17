@@ -219,8 +219,8 @@ free 演示了目前进度:微信公众号实现基本的机器人查询-回复,
 - 展示作者的著作列表(豆瓣数据)
 - 单个著作跳转豆瓣书籍页面
 
-![首页](/Users/ennolin/OneDrive/Documents/Coding/Python/tedprofiles/ui/list.png =320x568)
+![首页](http://imglf0.ph.126.net/R77c1gU1_goKL4vQ6cw_cQ==/6630623563002065934.png =320x568)
 
-![展开著作列表](/Users/ennolin/OneDrive/Documents/Coding/Python/tedprofiles/ui/unfold copy.png =320x568)
+![展开著作列表](http://imglf0.ph.126.net/_byNpQ5_qPNdFDOQCHhSTg==/6630755504397397494.png =320x568)
 
-![书籍列表页](/Users/ennolin/OneDrive/Documents/Coding/Python/tedprofiles/ui/booklist.png =320x568)
+![书籍列表页](http://imglf2.ph.126.net/NsYnDKSZg2g_DQO1RflP6A==/6630826972653202130.png =320x568)
