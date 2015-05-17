@@ -196,9 +196,31 @@ QA演示总结问题：
 产品功能要保证可用性：（调试授权代码合入后有问题）
 遇到的问题提前列出清单：（方便老师查看，节约时间）
 
+### 5.15 演示纪要
+free 演示了目前进度:微信公众号实现基本的机器人查询-回复,如输入"书名",从豆瓣返回授权信息;输入"大牛",返回列表(列表信息还未抓取).
 
+####问题
 
+1. "微信- SAE - 豆瓣" 通路已通,但是产品功能和价值点尚不明确
+2. 用微信作为交互界面,后面的多个接口调用总体时间较长,体验不佳
 
+####调整计划
 
+2015年05月16日三人碰头后,决定改用网页形式展示,待办事项:
 
+- 完成网页(H5)原型 -- 00
+- 网页设计和开发 -- 00
+- 抓取 TED 网页的作者信息 -- 弓与箭
+- 存储数据,接口调用和其他 -- free
 
+附 H5 原型图,实现的功能主要包括:
+
+- 展示 TED top 100 mosted viewed 作者列表
+- 展示作者的著作列表(豆瓣数据)
+- 单个著作跳转豆瓣书籍页面
+
+![首页](/Users/ennolin/OneDrive/Documents/Coding/Python/tedprofiles/ui/list.png =320x568)
+
+![展开著作列表](/Users/ennolin/OneDrive/Documents/Coding/Python/tedprofiles/ui/unfold copy.png =320x568)
+
+![书籍列表页](/Users/ennolin/OneDrive/Documents/Coding/Python/tedprofiles/ui/booklist.png =320x568)
