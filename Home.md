@@ -107,4 +107,4 @@ https://github.com/doraemonext/wechat-python-sdk
 
 ![展开著作列表](http://imglf0.ph.126.net/_byNpQ5_qPNdFDOQCHhSTg==/6630755504397397494.png)
 
-![书籍列表页](http://imglf2.ph.126.net/NsYnDKSZg2g_DQO1RflP6A==/6630826972653202130.png想·)
+![书籍列表页](http://imglf2.ph.126.net/NsYnDKSZg2g_DQO1RflP6A==/6630826972653202130.png)
